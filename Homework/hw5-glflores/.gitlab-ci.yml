@@ -1,0 +1,36 @@
+stages:
+
+  - test
+# milestone: pass at least two tests for one of the problems
+test-DoublyLinkedListTest:
+
+  stage: test
+
+  script:
+    - mkdir target
+    - javac -d target -cp target:junit-platform-console-standalone-1.9.2.jar -classpath junit-4.12.jar src/*.java test/*.java
+    - java -jar junit-platform-console-standalone-1.9.2.jar  --classpath target --select-class DoublyLinkedListTest
+
+test-EveryNthIteratorTest:
+
+  stage: test
+
+  script:
+    - javac -d target -cp target:junit-platform-console-standalone-1.9.2.jar -classpath junit-4.12.jar src/*.java test/*.java
+    - java -jar junit-platform-console-standalone-1.9.2.jar  --classpath target --select-class EveryNthIteratorTest
+
+test-RisingIteratorTest:
+
+  stage: test
+
+  script:
+    - javac -d target -cp target:junit-platform-console-standalone-1.9.2.jar -classpath junit-4.12.jar src/*.java test/*.java
+    - java -jar junit-platform-console-standalone-1.9.2.jar  --classpath target --select-class RisingIteratorTest
+
+test-SameIteratorTest:
+
+  stage: test
+
+  script:
+    - javac -d target -cp target:junit-platform-console-standalone-1.9.2.jar -classpath junit-4.12.jar src/*.java test/*.java
+    - java -jar junit-platform-console-standalone-1.9.2.jar  --classpath target --select-class SameIteratorTest

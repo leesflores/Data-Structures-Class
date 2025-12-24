@@ -1,0 +1,32 @@
+stages:
+
+  - test
+
+# test for milestone, pass all tests in PointTest
+test-PointTest:
+
+  stage: test
+
+  script:
+    - mkdir target
+    - javac -d target -cp target:junit-platform-console-standalone-1.9.2.jar -classpath junit-4.12.jar -classpath bridges-java-3.2.1.jar src/*.java test/*.java
+    - java -jar junit-platform-console-standalone-1.9.2.jar  --classpath target -cp bridges-java-3.2.1.jar --select-class PointTest
+
+# test for milestone, pass all tests in HorizontalLineTest
+test-HorizontalLineTest:
+
+  stage: test
+
+  script:
+    - javac -d target -cp target:junit-platform-console-standalone-1.9.2.jar -classpath junit-4.12.jar -classpath bridges-java-3.2.1.jar src/*.java test/*.java
+    - java -jar junit-platform-console-standalone-1.9.2.jar  --classpath target -cp bridges-java-3.2.1.jar --select-class HorizontalLineTest
+
+# test for milestone, pass all tests in VerticalLineTest
+test-VerticalLineTest:
+
+  stage: test
+
+  script:
+    - javac -d target -cp target:junit-platform-console-standalone-1.9.2.jar -classpath junit-4.12.jar -classpath bridges-java-3.2.1.jar src/*.java test/*.java
+    - java -jar junit-platform-console-standalone-1.9.2.jar  --classpath target -cp bridges-java-3.2.1.jar --select-class VerticalLineTest
+

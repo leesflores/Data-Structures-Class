@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0797e69f-dd45-40c7-ac59-aece7efa2fb8" name="Changes" comment="treemap: deleted collision and coordinate files" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectId" id="2ONvgDTRiTIbhCsW8fVDPSRutHw" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;openjdk-19&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/graceflores/Downloads/CS Code/lab12-glflores&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="lab12-glflores" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="lab12-glflores" />
+      <option name="filePath" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0797e69f-dd45-40c7-ac59-aece7efa2fb8" name="Changes" comment="" />
+      <created>1681413962499</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1681413962499</updated>
+      <workItem from="1681413963690" duration="711000" />
+      <workItem from="1681414722040" duration="1502000" />
+      <workItem from="1681435732006" duration="2670000" />
+      <workItem from="1681438668057" duration="25000" />
+      <workItem from="1681438696261" duration="161000" />
+      <workItem from="1681438871286" duration="66000" />
+      <workItem from="1681438947002" duration="303000" />
+      <workItem from="1681439255909" duration="186000" />
+      <workItem from="1681439445608" duration="381000" />
+      <workItem from="1681439859382" duration="1395000" />
+      <workItem from="1681441511670" duration="29000" />
+      <workItem from="1681482324219" duration="311000" />
+    </task>
+    <task id="LOCAL-00001" summary="added some files">
+      <created>1681414010642</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1681414010642</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Coordinate: add valid equals() method">
+      <created>1681415442556</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1681415442556</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Coordinate: explanation for why hashcode is invalid">
+      <created>1681415577631</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1681415577631</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Coordinate: added reference of Cat.java">
+      <created>1681435857112</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1681435857112</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Coordinate: beginning with x + y, the tests are running">
+      <created>1681435954969</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1681435954969</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Coordinate: comments added, completed">
+      <created>1681438344156</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1681438344156</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Bigram treemap: listening to computer suggestions">
+      <created>1681438534042</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1681438534042</updated>
+    </task>
+    <task id="LOCAL-00008" summary="I'm confused why this is looking weird">
+      <created>1681439049785</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1681439049785</updated>
+    </task>
+    <task id="LOCAL-00009" summary="???">
+      <created>1681439892562</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1681439892562</updated>
+    </task>
+    <task id="LOCAL-00010" summary="add new files, I accidentally added them to treemap branch before">
+      <created>1681440373031</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1681440373031</updated>
+    </task>
+    <task id="LOCAL-00011" summary="Main: update Coordinate">
+      <created>1681440537927</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1681440537927</updated>
+    </task>
+    <task id="LOCAL-00012" summary="treemap: deleted collision and coordinate files">
+      <created>1681440825683</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1681440825683</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.History.Properties">
+    <option name="COLUMN_ID_ORDER">
+      <list>
+        <option value="Default.Root" />
+        <option value="Default.Author" />
+        <option value="Default.Date" />
+        <option value="Default.Subject" />
+        <option value="Space.CommitStatus" />
+      </list>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="added some files" />
+    <MESSAGE value="Coordinate: add valid equals() method" />
+    <MESSAGE value="Coordinate: explanation for why hashcode is invalid" />
+    <MESSAGE value="Coordinate: added reference of Cat.java" />
+    <MESSAGE value="Coordinate: beginning with x + y, the tests are running" />
+    <MESSAGE value="Coordinate: comments added, completed" />
+    <MESSAGE value="Bigram treemap: listening to computer suggestions" />
+    <MESSAGE value="I'm confused why this is looking weird" />
+    <MESSAGE value="???" />
+    <MESSAGE value="add new files, I accidentally added them to treemap branch before" />
+    <MESSAGE value="Main: update Coordinate" />
+    <MESSAGE value="treemap: deleted collision and coordinate files" />
+    <option name="LAST_COMMIT_MESSAGE" value="treemap: deleted collision and coordinate files" />
+  </component>
+</project>

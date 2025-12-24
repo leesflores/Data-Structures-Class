@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8a627ebf-cf6f-46c5-b59c-8ea29e5cf79c" name="Changes" comment="added equals() method; Program runs successfully." />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="treemap" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectId" id="2OQy3hV2ldsQ1UkEXveI3tvqNyk" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src" />
+    </key>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8a627ebf-cf6f-46c5-b59c-8ea29e5cf79c" name="Changes" comment="" />
+      <created>1681506903016</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1681506903016</updated>
+      <workItem from="1681506904206" duration="16000" />
+      <workItem from="1681506980253" duration="4000" />
+      <workItem from="1681507032631" duration="3005000" />
+      <workItem from="1681816176281" duration="27000" />
+    </task>
+    <task id="LOCAL-00001" summary="added HashMap to BigramCounter">
+      <created>1681507229297</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1681507229297</updated>
+    </task>
+    <task id="LOCAL-00002" summary="added TreeMap to BigramCounter">
+      <created>1681507450666</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1681507450666</updated>
+    </task>
+    <task id="LOCAL-00003" summary="attempt #1; tests not passed">
+      <created>1681508363126</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1681508363126</updated>
+    </task>
+    <task id="LOCAL-00004" summary="added @Override before equals() and hashCode(); All tests passed.">
+      <created>1681508433199</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1681508433199</updated>
+    </task>
+    <task id="LOCAL-00005" summary="fixed compareTo() method; All tests passed.">
+      <created>1681508703678</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1681508703678</updated>
+    </task>
+    <task id="LOCAL-00006" summary="added new files">
+      <created>1681508951013</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1681508951013</updated>
+    </task>
+    <task id="LOCAL-00007" summary="pasted hashCode() from other lab12 file">
+      <created>1681509110998</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1681509110998</updated>
+    </task>
+    <task id="LOCAL-00008" summary="added equals() method; Program runs successfully.">
+      <created>1681509319486</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1681509319486</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="added HashMap to BigramCounter" />
+    <MESSAGE value="added TreeMap to BigramCounter" />
+    <MESSAGE value="attempt #1; tests not passed" />
+    <MESSAGE value="added @Override before equals() and hashCode(); All tests passed." />
+    <MESSAGE value="fixed compareTo() method; All tests passed." />
+    <MESSAGE value="added new files" />
+    <MESSAGE value="pasted hashCode() from other lab12 file" />
+    <MESSAGE value="added equals() method; Program runs successfully." />
+    <option name="LAST_COMMIT_MESSAGE" value="added equals() method; Program runs successfully." />
+  </component>
+</project>
